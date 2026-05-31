@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+
+# The generated vector index (data/index.json) is committed on purpose so the
+# repo is clone-and-run and the public Vercel demo answers immediately. It is
+# also rebuilt at deploy time by vercel.json (`npm run ingest && npm run build`)
+# and locally with `npm run ingest`.
+.vercel
